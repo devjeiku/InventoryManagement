@@ -10,8 +10,6 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
 parts/
 sdist/
 var/
@@ -21,13 +19,12 @@ wheels/
 *.egg
 MANIFEST
 .env
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
 db.sqlite3
+
+# Keep the virtual environment files
+!crud/Lib/
+!crud/Scripts/
+!crud/pyvenv.cfg
 
 # Frontend
 node_modules
